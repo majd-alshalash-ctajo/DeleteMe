@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarkaziaUpload", "MarkaziaUpload\MarkaziaUpload.csproj", "{BAB5AAA0-1E83-4FF5-9AAF-9CA55B10E4DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAB5AAA0-1E83-4FF5-9AAF-9CA55B10E4DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAB5AAA0-1E83-4FF5-9AAF-9CA55B10E4DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAB5AAA0-1E83-4FF5-9AAF-9CA55B10E4DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAB5AAA0-1E83-4FF5-9AAF-9CA55B10E4DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77697BB0-485C-4F96-B56A-AB2CD41E4A75}
+	EndGlobalSection
+EndGlobal
